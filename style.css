@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.calculator {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    width: 320px;
+}
+
+.display {
+    width: 100%;
+    padding: 20px;
+    font-size: 2.5rem;
+    text-align: right;
+    border: none;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 500;
+}
+
+.display:focus {
+    outline: none;
+    background-color: #e0e0e0;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.btn:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn.number {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.btn.number:hover {
+    background-color: #e8e8e8;
+}
+
+.btn.operator {
+    background-color: #667eea;
+    color: white;
+}
+
+.btn.operator:hover {
+    background-color: #5568d3;
+}
+
+.btn.equals {
+    background-color: #48bb78;
+    color: white;
+    grid-column: span 2;
+}
+
+.btn.equals:hover {
+    background-color: #38a169;
+}
+
+.btn.clear {
+    background-color: #f56565;
+    color: white;
+}
+
+.btn.clear:hover {
+    background-color: #e53e3e;
+}
+
+.btn.delete {
+    background-color: #ed8936;
+    color: white;
+}
+
+.btn.delete:hover {
+    background-color: #dd6b20;
+}
+
+.btn.zero {
+    grid-column: span 1;
+}
